@@ -55,10 +55,10 @@ Semua data, hasil analisis, notebook, dan dokumen proyek ada di folder Google Dr
 
 **[Project Big Data (Google Drive)](https://drive.google.com/drive/folders/1thjzPLZ_2oLfJ5HWk9TaxJUFzaWp0xIK?usp=drive_link)**
 
-| Folder | Isi | 
-|---|---|---|
-| `00_raw` | Data mentah Olist (https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce?select=olist_order_reviews_dataset.csv): `olist_order_items_dataset`, `olist_order_reviews_dataset`, `olist_products_dataset`, `product_category_name_translation` | 
-| `01_staging` | `staging_v1.csv`, satu baris per order (hasil cleaning dan join) |
-| `02_output` | `hasil_eclat_A.csv`, `hasil_eclat_B.csv`, `tabel_eksperimen.csv` (hasil Eclat) | 
-| `03_notebooks` | Notebook pipeline dan Eclat | 
-| `04_docs` | Laporan, slide, Decision Log, dan dokumen pendukung lain | 
+| Folder | Isi |
+|---|---|
+| `00_raw` | Data mentah Olist dari [Kaggle - Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), meliputi `olist_order_items_dataset.csv`, `olist_order_reviews_dataset.csv`, `olist_products_dataset.csv`, dan `product_category_name_translation.csv`. |
+| `01_staging` | `staging_v1.csv`, berisi satu baris per order sebagai hasil proses cleaning dan join data. |
+| `02_output` | `hasil_eclat_A.csv`, `hasil_eclat_B.csv`, dan `tabel_eksperimen.csv` sebagai hasil analisis menggunakan algoritma Eclat. |
+| `03_notebooks` | Notebook yang berisi pipeline pengolahan data dan implementasi algoritma Eclat. |
+| `04_docs` | Laporan, slide presentasi, Decision Log, dan dokumen pendukung lainnya. |
