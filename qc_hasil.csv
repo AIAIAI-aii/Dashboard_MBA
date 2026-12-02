@@ -1,0 +1,30 @@
+cek,hasil,detail
+S1 jumlah baris = 96.538,LULUS,96538
+S2 order_id unik,LULUS,duplikat: 0
+S3 tidak ada nilai kosong,LULUS,
+S4 label rating hanya rendah/netral/tinggi,LULUS,"['netral', 'rendah', 'tinggi']"
+S5 skor 1-5 dan cocok dengan label (1-2/3/4-5),LULUS,baris tidak cocok: 0
+S6 n_kategori = jumlah kategori di kolom kategori,LULUS,tidak cocok: 0
+S7 tidak ada kategori dobel dalam satu order,LULUS,
+S8 tidak ada kategori kosong/spasi,LULUS,
+S9 order multi-kategori = 723,LULUS,723
+"S10 rata-rata rating rendah = 14,1%",LULUS,14.11%
+"S11 office_furniture: 1.263 order, 22,8% rendah",LULUS,"1263 order, 22.80%"
+S12 jumlah kategori unik = 73,LULUS,73
+A1 kolom lengkap,LULUS,
+A2 n_kategori sama dengan hitungan staging,LULUS,beda: 0
+A3 n_order sama dengan hitungan staging,LULUS,beda: 0
+A4 support = n_order / 96.538,LULUS,
+A5 confidence = n_order / n_kategori,LULUS,
+A6 lift = confidence / baseline rating,LULUS,
+A7 semua kategori ≥ 50 order (ambang A),LULUS,min 65
+A8 tidak ada aturan dobel,LULUS,
+A9 rendah lift>1 = 14 aturan (sesuai notebook),LULUS,14
+B1 kolom lengkap,LULUS,
+B2 n_order pasangan sama dengan hitungan staging,LULUS,"36 baris dicek, beda: 0"
+B3 support = n_order / 723,LULUS,
+B4 semua aturan ≥ 8 order (ambang B),LULUS,min 8
+B5 pasangan simetris (A→B dan B→A sama n_order & lift),LULUS,
+B6 confidence & lift pasangan dihitung ulang cocok,LULUS,beda: 0
+B7 n_order kategori→rating (tunggal) sama dengan staging,LULUS,"47 baris, beda: 0"
+"B8 lift rating B memakai baseline data B (bukan 14,1%)",LULUS,baseline rendah B = 41.6% (A = 14.1%)
