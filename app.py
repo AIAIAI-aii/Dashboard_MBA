@@ -338,7 +338,7 @@ elif page == "Aturan Eclat A":
         fig.update_layout(height=max(300, 26 * len(top) + 100), margin=dict(t=20, b=10),
                           xaxis_title="Lift (garis putus-putus = 1)")
         st.plotly_chart(fig, width="stretch")
-        st.caption("Warna: merah = rating rendah, abu = netral, hijau = tinggi. Menampilkan 15 lift tertinggi.")
+        st.caption("Warna: merah = rating rendah, abu = netral, hijau = tinggi.")
 
         show = A[["antecedent", "consequent", "n_kategori", "n_order", "support", "confidence", "lift"]].copy()
         show[["support", "confidence"]] *= 100
